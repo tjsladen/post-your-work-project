@@ -5,7 +5,7 @@ import numpy as np
 CITY_DATA = { 'chicago': 'chicago.csv',
               'new york city': 'new_york_city.csv',
               'washington': 'washington.csv' }
-
+#make filter function to specify city and timeframe to analyse
 def get_filters():
     """
     Asks user to specify a city, month, and day to analyze.
@@ -28,7 +28,7 @@ def get_filters():
     print('-'*40)
     return city, month, day
 
-
+#make function to load data
 def load_data(city, month, day):
     """
     Loads data for the specified city and filters by month and day if applicable.
@@ -44,7 +44,7 @@ def load_data(city, month, day):
 
     return df
 
-
+#make function to display time stats
 def time_stats(df):
     """Displays statistics on the most frequent times of travel."""
 
@@ -63,7 +63,7 @@ def time_stats(df):
     print("\nThis took %s seconds." % (time.time() - start_time))
     print('-'*40)
 
-
+#make a function to display station stats
 def station_stats(df):
     """Displays statistics on the most popular stations and trip."""
 
@@ -82,7 +82,7 @@ def station_stats(df):
     print("\nThis took %s seconds." % (time.time() - start_time))
     print('-'*40)
 
-
+#make a function to display trip stats
 def trip_duration_stats(df):
     """Displays statistics on the total and average trip duration."""
 
@@ -98,7 +98,7 @@ def trip_duration_stats(df):
     print("\nThis took %s seconds." % (time.time() - start_time))
     print('-'*40)
 
-
+# make a function to display user stats
 def user_stats(df):
     """Displays statistics on bikeshare users."""
 
@@ -117,7 +117,7 @@ def user_stats(df):
     print("\nThis took %s seconds." % (time.time() - start_time))
     print('-'*40)
 
-
+#make a function to bring functions together
 def main():
     while True:
         city, month, day = get_filters()

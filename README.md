@@ -1,6 +1,6 @@
 # Bikeshare Project
 
- Python bikeshare data exploration project plus Git/GitHub practice
+Python bikeshare data exploration project plus Git/GitHub practice
 
 ## Information about how to use your project
 
